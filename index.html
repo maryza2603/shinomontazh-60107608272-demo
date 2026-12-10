@@ -43,6 +43,8 @@
   .bar__mark { font-family: var(--v-font-display); font-weight: 700; font-size: var(--v-t-sm); letter-spacing: .02em; text-decoration: none;
     display: inline-flex; align-items: center; gap: .55em; min-height: 44px; white-space: nowrap; }
   .bar__mark i { width: .9em; height: .9em; border-radius: 50%; border: .22em solid var(--v-accent); display: inline-block; }
+  .bar__mark img { width: 1.7em; height: 1.7em; border-radius: 50%; object-fit: cover; display: inline-block; box-shadow: 0 0 0 1px rgb(242 169 59 / .35); }
+  .foot img.foot__logo { width: 1.4em; height: 1.4em; border-radius: 50%; object-fit: cover; vertical-align: -0.32em; margin-right: .45em; }
   .bar__right { display: flex; align-items: center; gap: var(--v-4); }
   .bar__tel { text-decoration: none; font-weight: 600; font-size: var(--v-t-sm); color: var(--v-ink); display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--v-2); }
   @media (max-width: 700px) {
@@ -247,7 +249,7 @@
   <div class="v-grain" aria-hidden="true"></div>
 
   <header class="bar">
-    <a class="bar__mark" href="#top"><i aria-hidden="true"></i>Точка Ремонта</a>
+    <a class="bar__mark" href="#top"><img src="assets/logo.webp" alt="Логотип Точка Ремонта Автосервис">Точка Ремонта</a>
     <nav class="bar__right" aria-label="Быстрые ссылки">
       <a class="bar__tel" href="tel:+79129384911">+7 (912) 938-49-11</a>
       <a class="v-btn v-btn--ghost" href="#ceny">Цены</a>
@@ -459,7 +461,7 @@
           </div>
         </div>
         <footer class="foot">
-          <span>Точка Ремонта · Нижневартовск</span>
+          <span><img class="foot__logo" src="assets/logo.webp" alt="">Точка Ремонта · Нижневартовск</span>
           <span>Круглосуточный шиномонтаж, балансировка, выезд к машине</span>
         </footer>
       </div>
